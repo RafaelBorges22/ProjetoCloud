@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Produtos DB",
+      "Group": "Docker",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "produtos_db",
+      "Username": "admin",
+      "SSLMode": "prefer"
+    }
+  }
+}
